@@ -1,4 +1,5 @@
 import type { Settings } from '../types.d';
+export type { Settings };
 
 export const defaultSettings: Settings = {
 	wpm: 400,

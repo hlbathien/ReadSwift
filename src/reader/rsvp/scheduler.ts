@@ -44,7 +44,8 @@ export function schedulePlayer(cfg: PlayerConfig): PlayerController {
     cfg.setIndex(next);
     const token = tokens[next];
     const delay = nextDelayFor(token);
-    timer = setTimeout(() => requestAnimationFrame(step), delay);
+  const raf = (typeof requestAnimationFrame !== 'undefined') ? requestAnimationFrame : (cb:FrameRequestCallback)=> { setTimeout(()=>cb(performance.now()),0); return 0; };
+  timer = setTimeout(() => raf(step), delay);
   }
 
   function play() {

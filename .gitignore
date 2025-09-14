@@ -1,0 +1,31 @@
+# Node/Vite/React
+node_modules/
+dist/
+.vite/
+.vscode/
+.env
+.env.local
+.env.*
+*.log
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Build artifacts
+*.tsbuildinfo
+
+# Chrome extension
+*.crx
+*.pem
+
+# Tailwind/Jest
+coverage/
+tailwind.out.css
+
+# Misc
+.idea/
+*.bak
+*.tmp

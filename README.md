@@ -1,8 +1,8 @@
 # ReadSwift (Open SwiftRead Clone)
 
-Open-source Chromium extension providing RSVP (Rapid Serial Visual Presentation) speed reading for web pages, PDFs, and EPUBs.
+Open-source Chromium extension providing Rapid Serial Visual Presentation (RSVP) speed reading for web pages, PDFs, and EPUBs.
 
-Status: Core implementation largely in place (RSVP engine, tokenizer, ORP, scheduler with multipliers, dynamic PDF/EPUB ingestion, TTS scaffold, theming, keyboard + command shortcuts). Remaining polishing: full accessibility audit, RTL visual refinement, advanced error UI, screenshots.
+Status: Core implementation is in place (RSVP engine, tokenizer, ORP logic, scheduler with pause multipliers, PDF/EPUB ingestion, text-to-speech scaffold, theming, keyboard and command shortcuts). Remaining polish tasks: accessibility audit, RTL refinement, improved error messages, screenshots, and performance profiling.
 
 ## Features (Implemented / Planned)
 - [x] Project scaffolding / build config
@@ -27,24 +27,24 @@ Status: Core implementation largely in place (RSVP engine, tokenizer, ORP, sched
 - [ ] Screenshots & documentation polish
 
 ## Development
-Install dependencies then run dev build:
+Install dependencies (exact versions) then start development mode:
 ```
 npm install --save-exact
 npm run dev
 ```
-Build:
+Production build:
 ```
 npm run build
 ```
-Load `dist/` as unpacked extension in Chrome.
+Then load the `dist/` directory as an unpacked extension in Chrome or Edge.
 
 ## License
 MIT
 
-### Third-Party Attributions (initial list)
+### Third-Party Attributions
 - @mozilla/readability (MPL-2.0)
 - pdfjs-dist (Apache-2.0)
 - epub.js (BSD)
 - React (MIT)
 - Tailwind CSS (MIT)
-- OpenSpritz/Spray inspiration (MIT)
+- OpenSpritz / Spray (MIT inspiration for ORP logic)

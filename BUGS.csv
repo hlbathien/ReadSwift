@@ -1,0 +1,6 @@
+ID,Severity,Area,Title,Steps to Reproduce,Expected,Actual,Evidence (path/screenshot),Suspected Cause,Fix Hint
+1,Minor,Manifest,Popup path uses src/ prefix,Inspect built dist manifest and attempt to open popup,Popup loads correctly,Popup fails if path not adjusted or double nested,public/manifest.json,Incorrect default_popup path,Change to popup/popup.html
+2,Minor,Manifest,Options page path uses src/ prefix,Open options from extension menu,Options page loads,Options page may 404,public/manifest.json,Incorrect options_page path,Change to options/options.html
+3,Minor,Accessibility,Reading progress aria label generic,Open reader and inspect progress element,Descriptive ARIA label,Generic label 'Progress',src/reader/components/Progress.tsx,Label copy,Updated to 'Reading progress' (fixed)
+4,Minor,Accessibility,Rewind/Forward button labels ambiguous,Open reader controls,Buttons indicate word step count,Buttons ambiguous 'Rewind'/'Forward' only,src/reader/components/Controls.tsx,Copy lacks context,Added '10 words' (fixed)
+5,Minor,Copy,Missing expansion of RSVP acronym,Read README intro,RSVP defined on first use,RSVP unexplained,README.md,Missing expansion,Expanded acronym (fixed)

@@ -4,7 +4,7 @@
   "short_name": "SwiftRead Clone",
   "description": "RSVP speed reader for web pages, PDFs, and EPUBs. Open-source implementation.",
   "version": "1.0.0",
-  "action": { "default_popup": "src/popup/popup.html" },
+  "action": { "default_popup": "popup/popup.html" },
   "background": { "service_worker": "background/service-worker.js", "type": "module" },
   "permissions": ["activeTab", "scripting", "storage", "contextMenus"],
   "host_permissions": ["<all_urls>"],
@@ -17,9 +17,9 @@
   "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
   "commands": {
     "open-reader": { "suggested_key": { "default": "Alt+V" }, "description": "Open reader" },
-    "toggle-play-pause": { "suggested_key": { "default": "Alt+P" }, "description": "Play/Pause" },
-    "speed-up": { "suggested_key": { "default": "Alt+Up" }, "description": "Increase WPM" },
-    "speed-down": { "suggested_key": { "default": "Alt+Down" }, "description": "Decrease WPM" }
+  "toggle-play-pause": { "suggested_key": { "default": "Alt+P" }, "description": "Play/Pause" },
+  "rewind": { "suggested_key": { "default": "Alt+Left" }, "description": "Rewind" },
+  "forward": { "suggested_key": { "default": "Alt+Right" }, "description": "Forward" }
   },
-  "options_page": "src/options/options.html"
+  "options_page": "options/options.html"
 }
