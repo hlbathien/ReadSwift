@@ -1,0 +1,1 @@
+chrome.runtime.onMessage.addListener((e,o,E)=>{var t;if((e==null?void 0:e.type)==="READSWIFT_REQUEST_SELECTION"){const n=((t=window.getSelection())==null?void 0:t.toString())||"";chrome.runtime.sendMessage({type:"READSWIFT_SELECTION_CONTENT",payload:{text:n}})}});

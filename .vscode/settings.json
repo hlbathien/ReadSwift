@@ -1,0 +1,22 @@
+{
+  // Let Copilot act autonomously
+  "chat.agent.enabled": true,
+  "chat.agent.maxRequests": 250,
+
+  // Skip *all* tool & terminal confirmations (nuclear option)
+  "chat.tools.global.autoApprove": true,
+
+  // Let AI edit any file without asking
+  "chat.tools.edits.autoApprove": { "**/*": true },
+
+  // Auto-accept streamed edits after 1s
+  "chat.editing.autoAcceptDelay": 100,
+  "chat.editing.confirmEditRequestRemoval": false,
+  "chat.editing.confirmEditRequestRetry": false,
+
+  // Safety net you’ll appreciate later
+  "chat.checkpoints.enabled": true,
+
+  // (Nice to have) better file discovery with #codebase
+  "github.copilot.chat.codesearch.enabled": true
+}
